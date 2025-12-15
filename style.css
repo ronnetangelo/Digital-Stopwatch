@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Sansita+Swashed&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  background: #FDE0D9;
+  color: #000000;
+  font-family: 'Times New Roman', cursive;
+}
+.center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main{
+  width: 100%;
+  height: 100vh;
+}
+.container{
+  width: 500px;
+  height: 250px;
+  flex-direction: column;
+}
+.container h2{
+  font-size: 5rem;
+  margin: 35px;
+}
+button{
+  width: 150px;
+  height: 40px;
+  font-size: 1rem;
+  color: white;
+  background: #000000;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  background: #e93838; 
+  font-family: 'Times New Roman', cursive;
+  background: -webkit-linear-gradient(to right, de2#e93838, #e93838); 
+  background: linear-gradient(to right, #e93838, #e93838); 
+  -webkit-box-reflect: below 5px linear-gradient(transparent,#0004);
+}
